@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be Happy – Dein Weg zum Glück</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #ffd65c;
+            padding: 40px 20px;
+            text-align: center;
+            color: #333;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #222;
+        }
+
+        .pricing {
+            font-size: 1.2rem;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+
+        .guarantee {
+            background: #fff7c7;
+            border-left: 6px solid #ffd65c;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #eee;
+            margin-top: 50px;
+        }
+
+        .contact {
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Be Happy</h1>
+    <p>Dein Weg zu echtem Glück, Klarheit und innerer Stärke</p>
+</header>
+
+<div class="container">
+    
+    <div class="card">
+        <h2>Fühlst du dich verloren?</h2>
+        <p>
+            Viele Menschen wissen nicht, was ihre Leidenschaft ist, was sie wirklich glücklich macht 
+            oder welchen Sinn ihr Leben haben soll. Vielleicht steckst du in einer schlechten Phase, 
+            fühlst dich unzufrieden, blockiert oder hast das Gefühl, nicht voranzukommen.
+        </p>
+        <p>
+            Genau dafür bin ich da.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Wobei ich dir helfen kann</h2>
+        <ul>
+            <li>Deine wahre Leidenschaft finden</li>
+            <li>Den Lebenssinn wieder entdecken</li>
+            <li>Schwierige oder dunkle Phasen überwinden</li>
+            <li>Dein Leben bewusst verbessern</li>
+            <li>Produktiver und fokussierter werden</li>
+            <li>Vor allem: **wirklich glücklich werden**</li>
+        </ul>
+        <p>
+            Mein Fokus liegt darauf, dir zu helfen, echtes, nachhaltiges Glück zu finden – 
+            nicht kurzfristige Motivation, sondern eine Veränderung, die du in deinem Alltag spürst.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Preise</h2>
+        <p class="pricing">30 Minuten: 70 €</p>
+        <p class="pricing">60 Minuten: 120 €</p>
+
+        <div class="guarantee">
+            <strong>Warum dieser Preis?</strong><br>
+            Weil dein Leben es wert ist, sich wirklich positiv zu verändern.  
+            Der Preis ist mehr als gerechtfertigt – und ich stehe zu 100% hinter meiner Arbeit.  
+            <br><br>
+            **Solltest du keine Verbesserung spüren, bekommst du dein Geld zurück. Garantiert.**
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Kontakt</h2>
+        <p class="contact">
+            Schreib mir eine Nachricht an:  
+            <br><br>
+            <a href="mailto:DEINE.EMAIL@domain.de">DEINE.EMAIL@domain.de</a>
+        </p>
+        <p>Ich freue mich darauf, dich auf deinem Weg zum Glück zu begleiten.</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Be Happy – Veränderung beginnt bei dir.
+</footer>
+
+</body>
+</html>
